@@ -1,0 +1,80 @@
+1. Introduction
+
+This Privacy Policy explains how Stardust Labs ("we", "us", or "our") collects, uses, shares, and protects information in connection with the Incendy application available on other platforms ("the App").
+
+A general-purpose Discord bot for the Stardust Labs server providing moderation, support, and various tools.
+
+By using the App you agree to the collection and use of information as described in this policy. If you do not agree, please do not use the App.
+
+2. Information We Collect
+
+We may collect the following types of information:
+
+  - User IDs and account identifiers
+  - Messages and chat content
+
+3. How We Use Your Information
+
+We use the collected information for:
+
+  - Providing and improving app functionality
+
+4. Data Sharing and Disclosure
+
+We do not sell, trade, or share your personal information with third parties, except as required by law.
+
+9. Data Security
+
+We implement appropriate technical and organizational measures to protect your data, including encryption of data in transit using HTTPS/TLS protocols.
+
+However, no method of electronic transmission or storage is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
+
+10. Data Retention
+
+We retain your personal data for as long as your account is active or as needed to provide you with our services. When you delete your account, we will delete or anonymize your data within a reasonable timeframe, unless retention is required by law.
+
+12. Children's Privacy
+
+The App is not directed at children under 13 (or under 16 in the EEA/UK). We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will delete it.
+
+13. International Data Transfers
+
+Your data is stored and processed within the European Union / European Economic Area (EU/EEA).
+
+If any data is transferred outside the EEA, we ensure appropriate safeguards are in place, such as Standard Contractual Clauses approved by the European Commission.
+
+15. Your Rights
+
+Depending on your location, you may have the following rights regarding your personal data:
+
+  - Access the personal data we hold about you
+  - Request correction of inaccurate data
+  - Request deletion of your data
+  - Object to or restrict processing of your data
+  - Data portability (receive your data in a structured format)
+  - Withdraw consent at any time (where processing is based on consent)
+  - Lodge a complaint with a supervisory authority (EU/UK/Switzerland)
+  - Right to know what personal information is collected, used, and shared (California/US)
+  - Right to opt out of the sale or sharing of personal information (California/US)
+  - Right to non-discrimination for exercising your rights
+  - Right to anonymization, blocking, or deletion of unnecessary data (Brazil - LGPD)
+  - Right to request information about whether your data has been processed and to learn the purpose (Turkey - KVKK)
+
+To exercise your rights, you may:
+
+  - Email us at the address provided in the Contact section
+
+We will respond to your request within the timeframe required by applicable law.
+
+16. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new Privacy Policy within the App or through other appropriate communication channels.
+
+We encourage you to review this Privacy Policy periodically for any changes. Changes are effective when they are posted. Your continued use of the App after changes are posted constitutes your acceptance of the updated policy.
+
+17. Contact Us
+
+If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
+
+  - Developer: Stardust Labs
+  - Email: catter@stardustlabs.net

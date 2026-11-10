@@ -57,6 +57,7 @@ class Stats(commands.Cog):
 		view.add_item(discord.ui.Button(style=discord.ButtonStyle.link, label="Source Code", url="https://github.com/catter1/incendy", emoji=Constants.Emoji.GITHUB))
 		view.add_item(discord.ui.Button(style=discord.ButtonStyle.link, label="Donate", url="https://ko-fi.com/catter1", emoji=Constants.Emoji.KOFI))
 		view.add_item(discord.ui.Button(style=discord.ButtonStyle.blurple, label="Website (soon™️!)", disabled=True))
+		view.add_item(discord.ui.Button(style=discord.ButtonStyle.link, label="Privacy Policy", url="https://github.com/catter1/Incendy/blob/master/privacy-policy.txt", emoji=Constants.Emoji.SCALES))
 
 		await interaction.response.send_message(embed=embed, view=view, ephemeral=True)
 	
