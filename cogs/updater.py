@@ -120,11 +120,14 @@ class PlatformSelect(discord.ui.Select):
 		super().__init__(placeholder='Select your platforms...', min_values=1, max_values=max(1, len(options)), options=options)
 
 	async def callback(self, interaction: discord.Interaction):
+		print(self.values)
 		self.project_upload.set_platforms(self.values)
 
 		embed = interaction.message.embeds[0]
+		print(embed)
 		embed.description = f"Select which Minecraft versions that this {self.project_upload.project_name} version is compatible with.\n\n**OBS**: Make sure you select *all* compatible versions! For example, if uploading a 1.19.3 pack, select 1.19, 1.19.1, 1.19.2, and 1.19.3."
 		self.view.clear_items()
+		print(self.view)
 		self.view.add_item(VersionSelect(self.project_upload))
 		await interaction.response.edit_message(embed=embed, view=self.view)
 
