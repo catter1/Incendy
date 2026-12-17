@@ -110,7 +110,6 @@ class Updater(commands.Cog):
 class PlatformSelect(discord.ui.Select):
 	def __init__(self, project_upload: Project):
 		self.project_upload = project_upload
-		print(self.view)
 
 		options = [
 			discord.SelectOption(label=platform, description=self.project_upload.platforms[platform]["description"], emoji=self.project_upload.platforms[platform]["emoji"])
@@ -121,16 +120,15 @@ class PlatformSelect(discord.ui.Select):
 		super().__init__(placeholder='Select your platforms...', min_values=1, max_values=max(1, len(options)), options=options)
 
 	async def callback(self, interaction: discord.Interaction):
-		print(self.view)
 		self.project_upload.set_platforms(self.values)
 
 		embed = interaction.message.embeds[0]
 		embed.description = f"Select which Minecraft versions that this {self.project_upload.project_name} version is compatible with.\n\n**OBS**: Make sure you select *all* compatible versions! For example, if uploading a 1.19.3 pack, select 1.19, 1.19.1, 1.19.2, and 1.19.3."
-		print(self.view)
 		self.view.clear_items()
-		self.view.add_item(VersionSelect(self.project_upload))
-		print(self.view)
-		await interaction.response.edit_message(embed=embed, view=self.view)
+
+		view = discord.ui.View()
+		view.add_item(VersionSelect(self.project_upload))
+		await interaction.response.edit_message(embed=embed, view=view)
 
 class VersionSelect(discord.ui.Select):
 	def __init__(self, project_upload: Project):
