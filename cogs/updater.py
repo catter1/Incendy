@@ -85,8 +85,8 @@ class Updater(commands.Cog):
 			description=f"Select which platforms you'd like to upload {project} to.\n\n**OBS**: If you've uploaded a datapack, and select a modded platform, Incendy will automatically turn it into a mod!"
 		)
 		view = discord.ui.View()
-		patrons = await self.get_patrons(interaction)
-		project_upload = Project(client=self.client, archive=archive, project_name=project, patrons=patrons)
+		#patrons = await self.get_patrons(interaction)
+		project_upload = Project(client=self.client, archive=archive, project_name=project, patrons={})
 		view.add_item(PlatformSelect(project_upload))
 		
 		await interaction.response.send_message(embed=embed, view=view)
